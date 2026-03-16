@@ -2,6 +2,7 @@
 
 An interactive, generative art experience built with React and HTML5 Canvas. This project creates a serene, glowing environment where users can spawn ethereal butterflies, fluid light trails, and procedural audio chimes through interaction.
 
+
 ## ✨ Features
 
 * **Interactive Canvas:** Click or tap anywhere to spawn a glowing butterfly and a pulsing ripple.
